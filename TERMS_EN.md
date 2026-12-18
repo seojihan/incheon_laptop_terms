@@ -60,10 +60,10 @@ The operator may update these Terms to reflect changes in law, school policy, or
 
 Operation of the Service is subject to the laws of the Republic of Korea and the policies of the operating school and relevant education authorities. The parties should first seek resolution through the school's official procedures.
 
-## 13. Copyright
+## 13. Use of the source code and screens
 
-Rights in the source code, screens, and documents belong to the developer and to those who contributed to them. They may not be copied, modified, distributed, or offered as another service without written permission, except as permitted by law. Rights in the school's name and emblem belong to the school. The scope of use, any transfer of rights, and maintenance for an adopting school are set out in a separate written agreement.
+Ask the developer for permission before copying or distributing the source code or screens or using them in another service, except as permitted by law. The school's name and emblem belong to the school. The scope of use, any transfer of rights, and maintenance for an adopting school are set out in a separate written agreement.
 
 ## 14. Development and AI tools
 
-Seo Jihan carried out the overall planning, design, and development; a teammate took part in the early planning and screen design. AI tools provided by the school were used during development, and the developer decided what to build and whether to apply the results. Providing those tools does not by itself make the school a developer, operator, or guarantor of the Service. The Service itself contains no AI features, and staff decide on every rental request.
+Seo Jihan developed the Service alone. There was a teammate during the early planning, but they did not take part in the development. AI tools provided by the school were used during development, and the developer decided what to build and whether to apply the results. Providing those tools does not by itself make the school a developer, operator, or guarantor of the Service. The Service itself contains no AI features, and staff decide on every rental request.
